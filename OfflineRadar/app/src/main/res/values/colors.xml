@@ -1,0 +1,8 @@
+<resources>
+    <color name="ic_launcher_background">#0F172A</color>
+    <color name="radar_navy">#0F172A</color>
+    <color name="radar_cyan">#06B6D4</color>
+    <color name="radar_green">#10B981</color>
+    <color name="radar_amber">#F59E0B</color>
+    <color name="radar_red">#EF4444</color>
+</resources>

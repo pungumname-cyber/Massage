@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OfflineRadar</string>
+    <string name="offline_mesh_active">Offline Mesh Active</string>
+    <string name="host_room">Host Room</string>
+    <string name="join_room">Join Room</string>
+    <string name="scanning_nearby">Scanning for nearby devices…</string>
+    <string name="type_message_offline">Type a message offline…</string>
+</resources>
